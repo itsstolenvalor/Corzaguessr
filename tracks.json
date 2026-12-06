@@ -735,7 +735,7 @@
       "releaseDate": "2026-10-23",
       "title": "LUVBYT3 - Animal (Aeons Ago remix)",
       "links": {
-        "spotify": "https://open.spotify.com/track/0X07CCbdMgzJL7GHfuW5yA?si=3a147f78d24b4d35",
+        "spotify": "https://open.spotify.com/track/0X07CCbdMgzJL7GHfuW5yA",
         "appleMusic": "https://music.apple.com/us/song/animal-aeons-ago-radio-edit/6820344876",
         "youtube": "https://www.youtube.com/watch?v=BgD0TpPUcCY",
         "amazonMusic": "https://music.amazon.com/tracks/B0HMBBJ24F",
@@ -747,9 +747,16 @@
     },
     {
       "id": 54,
-      "releaseDate": null,
+      "releaseDate": "2026-12-04",
       "title": "Abel & Kane - Sweet Dreams (Aeons Ago remix)",
-      "links": {},
+      "links": {
+        "spotify": "https://open.spotify.com/track/1DC5daRkxWXY9u9pNNvKnV?si=e1423ff45b1d4752",
+        "appleMusic": "https://music.apple.com/us/song/sweet-dreams-aeons-ago-remix-edit/6838172200",
+        "youtube": "https://www.youtube.com/watch?v=dZV2P9B9z6I",
+        "amazonMusic": "https://music.amazon.com/tracks/B0HSMKXDJ6",
+        "tidal": "https://tidal.com/track/581429296",
+        "deezer": "https://www.deezer.com/track/4432463061"
+      },
       "duration": 146,
       "isNew": true
     }
